@@ -4,6 +4,7 @@
 | ScreenShare | [Aryan](https://github.com/iotaARYAN21/) |
 | FileSync | [Murali](https://github.com/Murali47k) |
 | Cloud| [Simeon](https://github.com/Simeonk1307) |
+| Whiteboard | [Raagam](https://github.com/Raagam-Parmar) |
 
 
 > [!NOTE]
