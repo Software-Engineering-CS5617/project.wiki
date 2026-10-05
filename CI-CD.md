@@ -18,6 +18,7 @@ This page houses documentation for things related to our CI/CD pipeline.
 ## Line and branch coverage
 
 - It is triggered whenever a new pull request to `main` is created
+- Concurrency is enabled (group name: `pr-<pull_request_number>`) so that in-flight outdated workflow runs from that group are killed
 - Runs a singular job called `build-test-coverage`:
     - Checks out code, sets up `.NET 10.0`
     - Restores and builds `.NET` projects
