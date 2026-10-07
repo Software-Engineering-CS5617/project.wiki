@@ -26,6 +26,9 @@ This page houses documentation for things related to our CI/CD pipeline.
     - Installs `Report Generator` tool
     - Enforces that the line coverage is greater than or equal to the CI/CD variable `LINE_COVERAGE_THRESHOLD`
     - Enforces that the branch coverage is greater than or equal to the CI/CD variable `BRANCH_COVERAGE_THRESHOLD`
+    - Create an artifact with the code coverage information
+    - Post a comment on the PR with the code coverage info
+    - Add code coverage info in run summary
 
 > [!NOTE]
 > `LINE_COVERAGE_THRESHOLD` and `BRANCH_COVERAGE_THRESHOLD` are expected to be CI/CD variables. If they are found to be undefined, they fall back to the following defaults:
