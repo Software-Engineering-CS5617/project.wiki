@@ -1,3 +1,7 @@
+Solution for Issue #83 ([CI/CD ] Build Failure: The runtime pack for Microsoft.NETCore.App.Runtime.win-x64 was not downloaded)
+
+---
+
 ## Create a WinUI Class Library
 
 First, copy your existing class library files into the `Models` folder of the WinUI Class Library.
