@@ -33,7 +33,7 @@ Inside the MSTest project's `.csproj` file, add the following tags to ensure tha
 <UseWinUI>false</UseWinUI>
 ```
 
-Finally, update your `using` statements from:
+Finally, update your `using` statements in Test files from:
 
 ```csharp
 using <Old_Class_Library>;
