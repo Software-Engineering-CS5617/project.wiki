@@ -1,8 +1,8 @@
-### Create a WinUI Class Library
+## Create a WinUI Class Library
 
 First, copy your existing class library files into the `Models` folder of the WinUI Class Library.
 
-### Make the WinUI Console App Buildable and Testable in CI/CD
+## Make the WinUI Console App Buildable and Testable in CI/CD
 
 Open the `.csproj` files and add the following tags inside `<PropertyGroup>`. Make sure that only one instance of each tag exists.
 
@@ -13,7 +13,7 @@ Open the `.csproj` files and add the following tags inside `<PropertyGroup>`. Ma
 <PublishReadyToRun>false</PublishReadyToRun>
 ```
 
-### Link Your WinUI Class Library Models to the Existing MSTest Project
+## Link Your WinUI Class Library Models to the Existing MSTest Project
 
 First, go to the `.Test` (MSTest) project and add a project reference to the WinUI Class Library where you copied your code into the `Models` folder.
 
